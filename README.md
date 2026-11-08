@@ -1,5 +1,5 @@
 # PayAware AI — Think Before You Pay
-An independent payment-awareness MVP by LOUFFI. Calm, contextual guidance with animated payment-flow arrows, URL signals, multilingual coaching, screenshot/camera input, optional AI vision and PayPal Sandbox order approval.
+An independent payment-awareness MVP by LOUFFI. Calm, contextual guidance with animated payment-flow arrows, URL signals, English-language coaching, screenshot/camera input, optional AI vision and PayPal Sandbox order approval.
 
 ## Run
 Node 20+: `npm run dev`. No dependencies. Optional environment variables are listed in `.env.example`; export them in your environment before starting. Never commit real secrets.
