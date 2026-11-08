@@ -1,0 +1,1 @@
+{"name":"payaware-ai","version":"0.1.0","type":"module","scripts":{"dev":"node server.mjs","test":"node --test test.mjs"}}
