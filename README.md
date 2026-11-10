@@ -1,6 +1,20 @@
 # PayAware AI — Think Before You Pay
 An independent payment-awareness MVP by LOUFFI. Calm, contextual guidance with animated payment-flow arrows, URL signals, English-language coaching, screenshot/camera input, optional AI vision and PayPal Sandbox order approval.
 
+## Judge setup and review
+Install Node.js 20.6 or newer, then:
+
+```sh
+git clone https://github.com/salahlouffidi/payaware-ai.git
+cd payaware-ai
+npm run dev
+```
+Open http://localhost:3000. Alternatively download the repository ZIP, extract it and run `npm run dev` in its root. No npm dependencies or API keys are required for deterministic URL guidance. Try `https://paypal.com.attacker.example/pay`, `https://www.paypal.com/`, and `http://merchant.example/pay` to compare the displayed evidence. Recognized hosts are not a safety verdict.
+
+Optional integrations: copy `.env.example` to `.env`, fill your own provider and PayPal Sandbox credentials, then run `node --env-file=.env server.mjs`. Missing AI is explicitly labeled as local fallback. Image preview works locally; AI image analysis needs a compatible configured provider. No keys are distributed with source.
+
+The hosted demo can require author sign-in; the complete local application is the review route. Repository visibility must be public before judges can download it.
+
 ## Run
 Node 20+: `npm run dev`. No dependencies. Optional environment variables are listed in `.env.example`; export them in your environment before starting. Never commit real secrets.
 
