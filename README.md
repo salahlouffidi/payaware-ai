@@ -1,5 +1,5 @@
 # PayAware AI — Think Before You Pay
-An independent payment-awareness MVP by LOUFFI. Calm, contextual guidance with animated payment-flow arrows, URL signals, English-language coaching, screenshot/camera input, optional AI vision and PayPal Sandbox order approval.
+An independent payment-awareness MVP by Salah Eddine Louffidi (LOUFFI). Calm, contextual guidance with animated payment-flow arrows, URL signals, English-language coaching, screenshot/camera input, optional AI vision and PayPal Sandbox order approval.
 
 ## Judge setup and review
 Install Node.js 20.6 or newer, then:
@@ -13,7 +13,7 @@ Open http://localhost:3000. Alternatively download the repository ZIP, extract i
 
 Optional integrations: copy `.env.example` to `.env`, fill your own provider and PayPal Sandbox credentials, then run `node --env-file=.env server.mjs`. Missing AI is explicitly labeled as local fallback. Image preview works locally; AI image analysis needs a compatible configured provider. No keys are distributed with source.
 
-The hosted demo can require author sign-in; the complete local application is the review route. Repository visibility must be public before judges can download it.
+Live demo (browser-only URL checks, no sign-in): https://salahlouffidi.github.io/payaware-ai/
 
 ## Run
 Node 20+: `npm run dev`. No dependencies. Optional environment variables are listed in `.env.example`; export them in your environment before starting. Never commit real secrets.
@@ -28,10 +28,10 @@ Node 20+: `npm run dev`. No dependencies. Optional environment variables are lis
 - Ordinary websites cannot overlay or inspect PayPal's login page. This is a separate educational companion / merchant-controlled flow, not PayPal's internal security layer.
 - AI output and recognized hostnames never guarantee safety or seller honesty. Screenshot content can be misleading. No credentials are collected.
 
-## Before public use / hackathon submission
-Configure and test real Sandbox credentials and AI key; complete end-to-end approval testing; add authentication/rate limits and privacy/retention terms appropriate to deployment; evaluate accuracy and accessibility with users. The current private deployment is a review MVP, not a production fraud detector. Never submit this as a completed AI integration until credentials and end-to-end checks are finished.
+## Roadmap
+End-to-end buyer approval testing, rate limits, privacy and retention terms for a public deployment, and user testing of advice accuracy and accessibility. This is an educational prototype, not a production fraud detector.
 
 MIT License. Not affiliated with or endorsed by PayPal.
 
 ## Jev integration
-TYPESAFE_API_KEY enables Jev to select a focused awareness lesson from derived hostname signals. It does not block payments or certify safety. Missing or unavailable providers fall back to local guidance.
+TYPESAFE_API_KEY enables Jev (TypeSafe's AI API) to select a focused awareness lesson from derived hostname signals. It does not block payments or certify safety. Missing or unavailable providers fall back to local guidance.
